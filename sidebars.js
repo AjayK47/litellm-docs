@@ -2136,6 +2136,7 @@ const providersSidebar = {
     "providers/cognition",
     "providers/cohere",
     "providers/compactifai",
+    "providers/concentrate",
     "providers/coralbricks",
     "providers/crusoe",
     "providers/dashscope",
