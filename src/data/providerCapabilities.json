@@ -418,6 +418,12 @@
       "chat"
     ]
   },
+  "providers/concentrate": {
+    "prefix": "concentrate",
+    "capabilities": [
+      "chat"
+    ]
+  },
   "providers/coralbricks": {
     "prefix": "coralbricks",
     "capabilities": [
